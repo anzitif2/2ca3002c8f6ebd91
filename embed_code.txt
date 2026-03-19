@@ -1,0 +1,8 @@
+Video URL:
+https://anzitif2.github.io/player/?list=https://raw.githubusercontent.com/anzitif2/2ca3002c8f6ebd91/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://anzitif2.github.io/player/?list=https://raw.githubusercontent.com/anzitif2/2ca3002c8f6ebd91/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/0a8ae25bd20a16216b52e99e8a846892.ass
